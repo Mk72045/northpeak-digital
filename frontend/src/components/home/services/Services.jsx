@@ -1,6 +1,6 @@
 import Container from "../../common/container";
 import ServiceCard from "./ServiceCard";
-import servicesData from "./servicesData";
+import servicesData from "./ServicesData";
 
 const Services = () => {
   return (
