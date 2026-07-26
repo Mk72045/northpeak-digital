@@ -24,40 +24,37 @@ const MobileMenu = ({ menuOpen, closeMenu }) => {
       <div className="flex items-center justify-between border-b px-6 py-4">
         <h2 className="text-2xl font-bold text-blue-600">NorthPeak</h2>
 
-        <button onClick={closeMenu} className="text-3xl">
+        <button
+          onClick={closeMenu}
+          className="block px-6 py-4 hover:bg-gray-100 hover:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded "
+          aria-label="Close navigation menu"
+          type="button"
+        >
           ×
         </button>
       </div>
-
-      <ul className="mt-5">
-        {navigation.map((item) => (
-          <li key={item.id}>
-            <a
-              href={item.href}
-              onClick={closeMenu}
-              className="
+      <div aria-label="Mobile Navigation">
+        <ul className="mt-5">
+          {navigation.map((item) => (
+            <li key={item.id}>
+              <a
+                href={item.href}
+                onClick={closeMenu}
+                className="
                 block
                 px-6
                 py-4
                 hover:bg-gray-100
                 hover:text-blue-600
               "
-            >
-              {item.title}
-            </a>
-          </li>
-        ))}
-      </ul>
-
-      {/* <div className="p-6">
-        <Button
-          href="#contact"
-          onClick={closeMenu}
-          className="block text-center w-full"
-        >
-          Get Started
-        </Button>
-      </div> */}
+                aria-label={item.title}
+              >
+                {item.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </aside>
   );
 };

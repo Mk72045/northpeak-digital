@@ -7,7 +7,19 @@ const DesktopMenu = () => {
         <li key={item.id}>
           <a
             href={item.href}
-            className="font-medium text-gray-700 transition duration-300 hover:text-blue-600"
+            aria-label={item.title}
+            className="
+              font-medium
+              text-gray-700
+              transition
+              duration-300
+              hover:text-blue-600
+              focus:outline-none
+              focus:ring-2
+              focus:ring-blue-500
+              focus:ring-offset-2
+              rounded
+            "
           >
             {item.title}
           </a>

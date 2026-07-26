@@ -1,6 +1,5 @@
 import { useState } from "react";
 import Button from "../../common/buttons/Button";
-// import Button from "../../common/Button";
 
 const ContactForm = () => {
   const [form, setForm] = useState({
@@ -44,6 +43,7 @@ const ContactForm = () => {
 
     if (Object.keys(newErrors).length === 0) {
       alert("Message sent successfully!");
+
       setForm({
         name: "",
         email: "",
@@ -54,45 +54,83 @@ const ContactForm = () => {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6" noValidate>
+      {/* Name */}
       <div>
+        <label htmlFor="name" className="sr-only">
+          Name
+        </label>
+
         <input
+          id="name"
           type="text"
           name="name"
           placeholder="Your Name"
           value={form.name}
           onChange={handleChange}
-          className="w-full rounded-lg border border-gray-300 p-3 focus:border-blue-600 focus:outline-none"
+          required
+          autoComplete="name"
+          aria-invalid={!!errors.name}
+          aria-describedby={errors.name ? "name-error" : undefined}
+          className="w-full rounded-lg border border-gray-300 p-3 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
+
         {errors.name && (
-          <p className="mt-1 text-sm text-red-600">{errors.name}</p>
+          <p id="name-error" className="mt-1 text-sm text-red-600">
+            {errors.name}
+          </p>
         )}
       </div>
 
+      {/* Email */}
       <div>
+        <label htmlFor="email" className="sr-only">
+          Email
+        </label>
+
         <input
+          id="email"
           type="email"
           name="email"
           placeholder="Your Email"
           value={form.email}
           onChange={handleChange}
-          className="w-full rounded-lg border border-gray-300 p-3 focus:border-blue-600 focus:outline-none"
+          required
+          autoComplete="email"
+          aria-invalid={!!errors.email}
+          aria-describedby={errors.email ? "email-error" : undefined}
+          className="w-full rounded-lg border border-gray-300 p-3 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
+
         {errors.email && (
-          <p className="mt-1 text-sm text-red-600">{errors.email}</p>
+          <p id="email-error" className="mt-1 text-sm text-red-600">
+            {errors.email}
+          </p>
         )}
       </div>
 
+      {/* Message */}
       <div>
+        <label htmlFor="message" className="sr-only">
+          Message
+        </label>
+
         <textarea
+          id="message"
           rows="6"
           name="message"
           placeholder="Your Message"
           value={form.message}
           onChange={handleChange}
-          className="w-full rounded-lg border border-gray-300 p-3 focus:border-blue-600 focus:outline-none"
+          required
+          aria-invalid={!!errors.message}
+          aria-describedby={errors.message ? "message-error" : undefined}
+          className="w-full rounded-lg border border-gray-300 p-3 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
+
         {errors.message && (
-          <p className="mt-1 text-sm text-red-600">{errors.message}</p>
+          <p id="message-error" className="mt-1 text-sm text-red-600">
+            {errors.message}
+          </p>
         )}
       </div>
 
