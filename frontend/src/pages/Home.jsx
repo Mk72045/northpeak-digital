@@ -1,17 +1,22 @@
+import { lazy, Suspense } from "react";
+
 import Hero from "../components/home/hero";
-import Services from "../components/home/services";
-import WhyChoose from "../components/home/whyChoose";
-import Pricing from "../components/home/pricing";
-import Contact from "../components/home/contact";
+
+const Services = lazy(() => import("../components/home/services"));
+const WhyChoose = lazy(() => import("../components/home/whyChoose"));
+const Pricing = lazy(() => import("../components/home/pricing"));
+const Contact = lazy(() => import("../components/home/contact"));
 
 function Home() {
   return (
     <div>
       <Hero />
-      <Services />
-      <WhyChoose />
-      <Pricing />
-      <Contact />
+      <Suspense fallback={null}>
+        <Services />
+        <WhyChoose />
+        <Pricing />
+        <Contact />
+      </Suspense>
     </div>
   );
 }

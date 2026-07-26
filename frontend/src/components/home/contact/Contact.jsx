@@ -3,7 +3,7 @@ import ContactForm from "./ContactForm";
 
 const Contact = () => {
   return (
-    <section id="contact" className="bg-slate-50 py-20">
+    <section id="contact" className="below-fold bg-slate-50 py-20">
       <Container>
         <div className="mb-14 text-center">
           <p className="font-semibold uppercase tracking-wider text-blue-600">

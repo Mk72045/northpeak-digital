@@ -1,4 +1,5 @@
 import Container from "../../common/container";
+import QuickLink from "./QuickLInks";
 import {
   FaFacebookF,
   FaTwitter,
@@ -8,15 +9,13 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-gray-300">
+    <footer className="bg-slate-900 text-gray-200">
       <Container className="py-12">
         {/* Top Footer */}
         <div className="grid grid-cols-1 gap-12 text-center md:grid-cols-2 lg:grid-cols-3 lg:gap-20">
           {/* Company */}
           <div className="lg:text-left">
-            <h3 className="text-2xl font-bold text-white">
-              NorthPeak Digital
-            </h3>
+            <h3 className="text-2xl font-bold text-white">NorthPeak Digital</h3>
 
             <p className="mt-4 leading-7">
               We build fast, modern, and responsive websites that help
@@ -59,26 +58,24 @@ const Footer = () => {
 
           {/* Social */}
           <div className="md:col-span-2 md:text-center lg:col-span-1">
-            <h4 className="mb-4 text-lg font-semibold text-white">
-              Follow Us
-            </h4>
+            <h4 className="mb-4 text-lg font-semibold text-white">Follow Us</h4>
 
             <div className="flex justify-center gap-5 text-xl">
-              <a href="#" className="transition hover:text-white">
-                <FaFacebookF />
-              </a>
+              <QuickLink href="#" ariaLabel="Facebook">
+                <FaFacebookF aria-hidden="true" />
+              </QuickLink>
 
-              <a href="#" className="transition hover:text-white">
-                <FaTwitter />
-              </a>
+              <QuickLink href="#" ariaLabel="Twitter">
+                <FaTwitter aria-hidden="true" />
+              </QuickLink>
 
-              <a href="#" className="transition hover:text-white">
-                <FaLinkedinIn />
-              </a>
+              <QuickLink href="#" ariaLabel="LinkedIn">
+                <FaLinkedinIn aria-hidden="true" />
+              </QuickLink>
 
-              <a href="#" className="transition hover:text-white">
-                <FaInstagram />
-              </a>
+              <QuickLink href="#" ariaLabel="Instagram">
+                <FaInstagram aria-hidden="true" />
+              </QuickLink>
             </div>
           </div>
         </div>
@@ -86,8 +83,7 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="mt-10 border-t border-slate-700 pt-6 text-center text-sm">
           <p>
-            © {new Date().getFullYear()} NorthPeak Digital. All rights
-            reserved.
+            © {new Date().getFullYear()} NorthPeak Digital. All rights reserved.
           </p>
 
           <p className="mt-2">

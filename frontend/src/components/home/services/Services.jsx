@@ -4,7 +4,7 @@ import servicesData from "./ServicesData";
 
 const Services = () => {
   return (
-    <section id="services" className="py-20 bg-white">
+    <section id="services" className="below-fold bg-white py-20">
       <Container>
         <div className="mb-14 text-center">
           <p className="font-semibold text-blue-600">OUR SERVICES</p>

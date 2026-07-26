@@ -1,24 +1,27 @@
-import heroImage from "../../../assets/hero.webp";
-
 const HeroImage = () => {
   return (
     <div className="flex flex-1 justify-center">
-      <img
-        src={heroImage}
-        alt="Developer working on a laptop"
-        width="900"
-        height="600"
-        loading="eager"
-        decoding="async"
-        fetchPriority="high"
-        className="
-          w-full
-          max-w-md
-          rounded-3xl
-          shadow-xl
-          md:max-w-xl
-        "
-      />
+      <picture>
+        <source media="(max-width: 768px)" srcSet="/hero-mobile.webp" />
+        <img
+          src="/hero.webp"
+          alt="Developer working on a laptop"
+          width="800"
+          height="533"
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
+          className="
+            aspect-[800/533]
+            h-auto
+            w-full
+            max-w-md
+            rounded-3xl
+            shadow-xl
+            md:max-w-xl
+          "
+        />
+      </picture>
     </div>
   );
 };

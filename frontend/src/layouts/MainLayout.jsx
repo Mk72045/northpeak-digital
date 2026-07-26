@@ -1,7 +1,9 @@
+import { lazy, Suspense } from "react";
 import { Outlet } from "react-router-dom";
 
 import Navbar from "../components/common/navbar";
-import Footer from "../components/common/footer";
+
+const Footer = lazy(() => import("../components/common/footer"));
 
 const MainLayout = () => {
   return (
@@ -12,7 +14,9 @@ const MainLayout = () => {
         <Outlet />
       </main>
 
-      <Footer />
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </>
   );
 };

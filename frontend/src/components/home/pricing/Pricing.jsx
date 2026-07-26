@@ -35,7 +35,7 @@ const plans = [
 
 const Pricing = () => {
   return (
-    <section id="pricing" className="py-20 bg-white">
+    <section id="pricing" className="below-fold bg-white py-20">
       <Container>
         <div className="mb-14 text-center">
           <p className="font-semibold uppercase tracking-wider text-blue-600">

@@ -4,7 +4,7 @@ import { features } from "./feature";
 
 const WhyChoose = () => {
   return (
-    <section id="why-us" className="bg-slate-50 py-20">
+    <section id="why-us" className="below-fold bg-slate-50 py-20">
       <Container>
         <div className="mb-14 text-center">
           <p className="font-semibold uppercase tracking-wider text-blue-600">

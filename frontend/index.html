@@ -36,17 +36,20 @@
     />
     <meta property="og:type" content="website" />
 
-    <!-- Performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <!-- LCP image preload (responsive) -->
     <link
-      rel="preconnect"
-      href="https://fonts.gstatic.com"
-      crossorigin
+      rel="preload"
+      as="image"
+      href="/hero-mobile.webp"
+      media="(max-width: 768px)"
+      fetchpriority="high"
     />
-
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="image"
+      href="/hero.webp"
+      media="(min-width: 769px)"
+      fetchpriority="high"
     />
   </head>
 
