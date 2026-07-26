@@ -96,3 +96,7 @@ The footer includes the required credit line linking to Digital Heroes:
 ## Repo
 
 https://github.com/Mk72045/northpeak-digital
+
+## AI use
+
+See [AI_USE.md](./AI_USE.md) for a short note on how AI tools were used in this project.
